@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "349853845404",
+    "project_id": "inzynierka-ff06e",
+    "storage_bucket": "inzynierka-ff06e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349853845404:android:9569e48fa56b57dcd8ea59",
+        "android_client_info": {
+          "package_name": "com.example.test3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkwhyvEgOgkZ7kHauU5U6fYQziohFLUKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
